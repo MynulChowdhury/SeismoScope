@@ -11,7 +11,7 @@
 library(shiny)
 library(leaflet)
 library(ggplot2)
-library(DT)
+library(DT) 
 
 # ============================================================
 # 1. LOAD AND VALIDATE USGS DATA
@@ -759,7 +759,7 @@ server <- function(input, output, session) {
     ) |>
 
       addProviderTiles(
-        providers$CartoDB.Positron,
+        providers$OpenStreetMap,
         group = "Light Map"
       ) |>
 
