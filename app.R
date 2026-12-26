@@ -594,7 +594,15 @@ ui <- fluidPage(
 
     br(),
 
-    "University of Louisiana at Lafayette | CIVE 596",
+    "Graduate Research Assistant",
+
+    br(),
+
+    "Department of Civil and Environmental Engineering",
+
+    br(),
+
+    "University of Louisiana at Lafayette",
 
     br(),
 
